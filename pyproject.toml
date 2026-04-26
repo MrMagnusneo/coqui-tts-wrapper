@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "coqui-tts-wrapper"
+version = "0.1.0"
+description = "Small wrapper and CLI for Coqui TTS"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "TTS",
+]
+
+[project.scripts]
+coqui-tts-wrapper = "coqui_tts.cli:main"
+
+[tool.setuptools]
+packages = ["coqui_tts"]
