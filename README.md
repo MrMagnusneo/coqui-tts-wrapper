@@ -21,6 +21,26 @@ cd /home/x13/VScodeProjects/tts/coqui-tts-wrapper
 python -m pip install -e .
 ```
 
+### Сборка
+Сборка Python-пакета:
+
+```bash
+cd /home/x13/VScodeProjects/tts/coqui-tts-wrapper
+python -m pip install build
+python -m build
+```
+
+Сборка одного исполняемого файла через PyInstaller:
+
+```bash
+cd /home/x13/VScodeProjects/tts/coqui-tts-wrapper
+python -m pip install pyinstaller
+python -m PyInstaller --clean --onefile --name coqui-tts-wrapper --collect-all TTS coqui_tts/__main__.py
+```
+
+На Linux результат будет в `dist/coqui-tts-wrapper`, на Windows - в `dist\coqui-tts-wrapper.exe`.
+Модели Coqui не встраиваются в файл программы: они автоматически скачиваются при первом запуске.
+
 ### CLI
 ```bash
 python -m coqui_tts --text "Hello from Coqui" --out out.wav
@@ -79,6 +99,26 @@ Original project: https://github.com/coqui-ai/TTS
 cd /home/x13/VScodeProjects/tts/coqui-tts-wrapper
 python -m pip install -e .
 ```
+
+### Build
+Build the Python package:
+
+```bash
+cd /home/x13/VScodeProjects/tts/coqui-tts-wrapper
+python -m pip install build
+python -m build
+```
+
+Build a single executable with PyInstaller:
+
+```bash
+cd /home/x13/VScodeProjects/tts/coqui-tts-wrapper
+python -m pip install pyinstaller
+python -m PyInstaller --clean --onefile --name coqui-tts-wrapper --collect-all TTS coqui_tts/__main__.py
+```
+
+On Linux the result is `dist/coqui-tts-wrapper`; on Windows it is `dist\coqui-tts-wrapper.exe`.
+Coqui models are not bundled into the executable: they are downloaded automatically on first use.
 
 ### CLI
 ```bash
