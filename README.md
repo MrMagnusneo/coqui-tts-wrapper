@@ -11,6 +11,8 @@
 
 Оригинальный проект: https://github.com/coqui-ai/TTS
 
+Оригинальный репозиторий `coqui-ai/TTS` уже содержит богатый API и CLI для синтеза речи. Данный проект представляет собой минимальную обертку (wrapper), дублирующую часть этого функционала. Главный и, по сути, единственный смысл существования этого проекта — это предоставление удобной структуры для сборки автономного исполняемого файла через PyInstaller для тех пользователей, у которых не установлен Python.
+
 ### Структура
 - `coqui_tts/` - Python-пакет, wrapper и CLI.
 - `pyproject.toml` - зависимости и console script.
@@ -89,6 +91,8 @@ engine.synthesize_to_file("Hello from API", "out.wav")
 `coqui-tts-wrapper` is a small wrapper and CLI wrapper for Coqui TTS. Models are downloaded automatically by Coqui on first use and stored in its normal cache.
 
 Original project: https://github.com/coqui-ai/TTS
+
+The original `coqui-ai/TTS` repository already provides a rich API and CLI for speech synthesis. This project is a minimal wrapper that duplicates some of this functionality. The main, and essentially only, reason for this project's existence is to provide a convenient structure for building a standalone executable file via PyInstaller for end-users who do not have a Python environment set up.
 
 ### Layout
 - `coqui_tts/` - Python package, API, and CLI.
